@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19" />
+      <stop offset="50%" stop-color="#0c192c" />
+      <stop offset="100%" stop-color="#081220" />
+    </linearGradient>
+
+    <radialGradient id="radarGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.22" />
+      <stop offset="70%" stop-color="#0088ff" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0088ff" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="sweepGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e3a5f" stroke-width="0.6" stroke-opacity="0.35" />
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" />
+
+  <!-- Animated Radar / Sensor Rings (Background Layer) -->
+  <g transform="translate(960, 160)">
+    <circle r="130" fill="url(#radarGlow)" />
+    <circle r="120" fill="none" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="6 4" />
+    <circle r="85" fill="none" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.2" />
+    <circle r="50" fill="none" stroke="#00f0ff" stroke-width="1" stroke-opacity="0.25" />
+    <line x1="-125" y1="0" x2="125" y2="0" stroke="#00f0ff" stroke-width="0.6" stroke-opacity="0.2" />
+    <line x1="0" y1="-125" x2="0" y2="125" stroke="#00f0ff" stroke-width="0.6" stroke-opacity="0.2" />
+
+    <!-- Rotating Radar Sweep -->
+    <g>
+      <path d="M 0 0 L 120 0 A 120 120 0 0 1 84.85 84.85 Z" fill="url(#sweepGrad)" />
+      <line x1="0" y1="0" x2="120" y2="0" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.7" />
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="6s" repeatCount="indefinite" />
+    </g>
+
+    <!-- Pulsing Target Blips -->
+    <circle cx="48" cy="-42" r="3.5" fill="#00ff9d" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="-65" cy="30" r="3" fill="#ff5e7e" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="22" cy="72" r="3" fill="#00f0ff" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Animated Data Flow Lines (Background Layer) -->
+  <g stroke="#00f0ff" stroke-width="1.2" stroke-opacity="0.25" fill="none">
+    <path d="M 40 270 Q 300 230 600 265 T 1140 250" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite" />
+    </path>
+    <path d="M 40 50 Q 350 85 700 45 T 1140 60" stroke-dasharray="6 10" stroke="#38bdf8">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="4s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always Crisp and Unobstructed) -->
+  <g transform="translate(64, 110)">
+    <rect x="-14" y="-36" width="760" height="172" rx="12" fill="#070d19" fill-opacity="0.72" stroke="#1e3a5f" stroke-width="1" />
+    <text x="10" y="12" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Defense Targeting
+    </text>
+    <text x="10" y="56" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#38bdf8" letter-spacing="0.5">
+      &amp; Decision Support
+    </text>
+    <text x="10" y="98" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1" letter-spacing="0.8">
+      Sensor-to-Shooter • Multi-Sensor Fusion • C4ISR • Geospatial AI • Open-Source &amp; SaaS
+    </text>
+  </g>
+</svg>
