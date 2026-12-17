@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Defense Solutions (Target Identification & Effector Pairing / AIP)](https://palantir.com)**  
-
-  AI-powered defense decision-support platform that fuses multi-source intelligence, identifies high-priority tracks, evaluates optimal asset-to-target pairings, and enforces human-in-the-loop approval workflows.
-
-
-
-- **[Anduril Lattice OS](https://anduril.com)**  
-
-  Autonomous command-and-control software platform integrating radar, electro-optical/infrared (EO/IR), and RF sensors to detect, classify, track, and cue unmanned systems in real time.
-
-
-
-- **[Shield AI (Hivemind)](https://shield.ai)**  
-
-  Autonomous edge AI pilot enabling unmanned aircraft to dynamically perceive, identify, and coordinate tactical objectives in GPS- and communications-denied environments.
-
-
-
-- **[Helsing](https://helsing.ai)**  
-
-  European defense AI platform specializing in real-time multi-sensor fusion, electronic warfare signal processing, and software-defined reconnaissance and decision support.
-
-
-
-- **[Primer AI](https://primer.ai)**  
-
-  AI-native intelligence analysis platform leveraging NLP and foundation models to extract entities, geolocate events, and synthesize unstructured intelligence for rapid operational decision-making.
-
-
-
-- **[Rebellion Defense](https://rebelliondefense.com)**  
-
-  Defense technology provider building AI-driven mission autonomy, cyber readiness, and tactical decision-support software for national security and allied forces.
-
-
-
-- **[Scale AI Defense (Donovan)](https://scale.com)**  
-
-  AI data and decision-support platform providing defense operators with curated satellite/sensor training datasets, model evaluation, and LLM-powered operational planning tools.
-
-
-
-- **[Northrop Grumman IBCS & Battle Management](https://northropgrumman.com)**  
-
-  Integrated air and missile defense battle command architecture fusing disparate radar and sensor feeds into a unified fire-control network for optimal interceptor pairing.
-
-
-
-- **[Raytheon (RTX) Multi-Domain Command & Control](https://rtx.com)**  
-
-  Enterprise defense battle management, sensor fusion, and precision engagement decision-support systems supporting joint and coalition operations.
-
-
-
-- **[Lockheed Martin C4ISR & Joint All-Domain Operations](https://lockheedmartin.com)**  
-
-  Integrated battle management, autonomous mission systems, and AI-assisted sensor-to-shooter decision aids across air, land, sea, space, and cyber domains.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Palantir Defense Solutions (Target Identification & Effector Pairing / AIP)](https://palantir.com)** | AI-powered defense decision-support platform that fuses multi-source intelligence, identifies high-priority tracks, evaluates optimal asset-to-target pairings, and enforces human-in-the-loop approval workflows. | Enterprise contracts typically start at **$100,000+ / year** (up to multi-million-dollar DoD awards) | **Free Forever AIP Developer Tier ($0):** capped at ~5 collaborators and restricted Ontology object types for prototyping; **AIP Bootcamps** for short-term enterprise pilots |
+| **[Anduril Lattice OS](https://anduril.com)** | Autonomous command-and-control software platform integrating radar, electro-optical/infrared (EO/IR), and RF sensors to detect, classify, track, and cue unmanned systems in real time. | Government contract vehicles (e.g., **$87M** counter-UAS C2 task order under a 10-year **$20B** U.S. Army vehicle) | **Free Lattice SDK Sandboxes ($0):** provided free to approved developers with unlimited API calls and simulated data (no public self-serve OS trial) |
+| **[Shield AI (Hivemind)](https://shield.ai)** | Autonomous edge AI pilot enabling unmanned aircraft to dynamically perceive, identify, and coordinate tactical objectives in GPS- and communications-denied environments. | Program-based OEM/DoD licensing (no public self-serve rate card; custom defense acquisition) | **Hivemind Catalyst Trial Program:** structured **3-month** evaluation with embedded Shield AI engineers and simulation environments (no self-serve download) |
+| **[Helsing](https://helsing.ai)** | European defense AI platform specializing in real-time multi-sensor fusion, electronic warfare signal processing, and software-defined reconnaissance and decision support. | **£10,000 – £250,000+** for Evaluation Licences (EL) on public sector frameworks; Configuration/Product Licences scale to multi-million-euro contracts | **No free tier:** paid **Evaluation Licences (EL)** with a minimum **2-week** term for proof-of-concept testing |
+| **[Primer AI](https://primer.ai)** | AI-native intelligence analysis platform leveraging NLP and foundation models to extract entities, geolocate events, and synthesize unstructured intelligence for rapid operational decision-making. | Enterprise/DoD deployment contracts via direct sales (no public self-serve tier for `primer.ai` defense) | **No self-serve free trial:** gated behind formal product demos and scoped government/enterprise evaluations |
+| **[Rebellion Defense](https://rebelliondefense.com)** | Defense technology provider building AI-driven mission autonomy, cyber readiness, and tactical decision-support software for national security and allied forces. | Federal/DoD procurement & SBIR contracts (e.g., U.S. Navy *Iris* / U.S. Army *Nova* awards; no public rate card) | **No self-serve free trial:** formal product demonstrations and briefings available only to authorized government/defense entities |
+| **[Scale AI Defense (Donovan)](https://scale.com)** | AI data and decision-support platform providing defense operators with curated satellite/sensor training datasets, model evaluation, and LLM-powered operational planning tools. | Mid-market enterprise contracts average **~$93,000 / year**; AWS Marketplace *Scale Donovan* (up to 250 users) listed at **$1,000,000 / month** ceiling | **Self-serve free tier retired** (historically 1,000 labeling units / 10,000 images); now requires direct sales engagement |
+| **[Northrop Grumman IBCS & Battle Management](https://northropgrumman.com)** | Integrated air and missile defense battle command architecture fusing disparate radar and sensor feeds into a unified fire-control network for optimal interceptor pairing. | Major DoD production contracts (e.g., **$21M** mobile prototype, **$481M** 5-year software extension, **$1.4B** LRIP/FRP) | **No free tier or trial:** procured exclusively via U.S. Army and allied Foreign Military Sales (FMS) contracts |
+| **[Raytheon (RTX) Multi-Domain Command & Control](https://rtx.com)** | Enterprise defense battle management, sensor fusion, and precision engagement decision-support systems supporting joint and coalition operations. | Multi-award IDIQ & GSA MAS vehicles (e.g., **$900M** Army Modernization Priorities IDIQ; **$8B** ceiling NC3 terminals) | **No free tier or trial:** procured exclusively through federal contracting vehicles (IDIQ / GSA MAS) |
+| **[Lockheed Martin C4ISR & Joint All-Domain Operations](https://lockheedmartin.com)** | Integrated battle management, autonomous mission systems, and AI-assisted sensor-to-shooter decision aids across air, land, sea, space, and cyber domains. | **$66M – $72M** per hull (USCG NSC C4ISR); **$130M – $240M+** for Aegis/C2BMC modeling & combat systems engineering | **No free tier or trial:** procured via CPFF/CPIF/FFP/IDIQ government defense contracts |
 
 
 
