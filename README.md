@@ -61,90 +61,90 @@ The global **C4ISR and defense targeting decision-support market** is estimated 
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Star Count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Ultralytics YOLO / YOLOv8-OBB](https://github.com/ultralytics/ultralytics)** [![GitHub stars](https://img.shields.io/github/stars/ultralytics/ultralytics?style=social&color=white)](https://github.com/ultralytics/ultralytics/stargazers)  
+- **[Ultralytics YOLO / YOLOv8-OBB](https://github.com/ultralytics/ultralytics)** [![GitHub_Stars](https://img.shields.io/github/stars/ultralytics/ultralytics?style=social&color=white)](https://github.com/ultralytics/ultralytics/stargazers)  
   High-speed open-source real-time object detection framework supporting Oriented Bounding Boxes (OBB) widely used for detecting vehicles, vessels, and aircraft in overhead EO/IR imagery.
 
-- **[Supervision (Roboflow)](https://github.com/roboflow/supervision)** [![GitHub stars](https://img.shields.io/github/stars/roboflow/supervision?style=social&color=white)](https://github.com/roboflow/supervision/stargazers)  
+- **[Supervision (Roboflow)](https://github.com/roboflow/supervision)** [![GitHub_Stars](https://img.shields.io/github/stars/roboflow/supervision?style=social&color=white)](https://github.com/roboflow/supervision/stargazers)  
   Reusable open-source computer vision utilities for polygon geofence zone intrusion detection, object tracking overlays, and real-time sensor stream annotation.
 
-- **[ArduPilot](https://github.com/ArduPilot/ardupilot)** [![GitHub stars](https://img.shields.io/github/stars/ArduPilot/ardupilot?style=social&color=white)](https://github.com/ArduPilot/ardupilot/stargazers)  
+- **[ArduPilot](https://github.com/ArduPilot/ardupilot)** [![GitHub_Stars](https://img.shields.io/github/stars/ArduPilot/ardupilot?style=social&color=white)](https://github.com/ArduPilot/ardupilot/stargazers)  
   Battle-tested open-source autonomous vehicle autopilot suite supporting mission planning, waypoint routing, and multi-domain unmanned systems (air, ground, sea).
 
-- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
+- **[CesiumJS](https://github.com/CesiumGS/cesium)** [![GitHub_Stars](https://img.shields.io/github/stars/CesiumGS/cesium?style=social&color=white)](https://github.com/CesiumGS/cesium/stargazers)  
   Flagship open-source 3D geospatial globe and map engine used to visualize 3D terrain line-of-sight, sensor coverage domes, orbital mechanics, and real-time track trajectories.
 
-- **[SciPy (`scipy.optimize`)](https://github.com/scipy/scipy)** [![GitHub stars](https://img.shields.io/github/stars/scipy/scipy?style=social&color=white)](https://github.com/scipy/scipy/stargazers)  
+- **[SciPy (`scipy.optimize`)](https://github.com/scipy/scipy)** [![GitHub_Stars](https://img.shields.io/github/stars/scipy/scipy?style=social&color=white)](https://github.com/scipy/scipy/stargazers)  
   Foundational open-source scientific computing library implementing linear sum assignment (Hungarian algorithm), trajectory integration, and numerical optimization for tracking and pairing.
 
-- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub_Stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
   Leading open-source Geographic Information System (GIS) for Digital Elevation Model (DEM) viewshed analysis, intervisibility calculation, and tactical geospatial intelligence.
 
-- **[deck.gl](https://github.com/visgl/deck.gl)** [![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
+- **[deck.gl](https://github.com/visgl/deck.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
   GPU-powered WebGL2 geospatial data visualization framework for rendering massive real-time track streams, heatmaps, and multi-sensor coverage layers.
 
-- **[OR-Tools (Google Operations Research)](https://github.com/google/or-tools)** [![GitHub stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
+- **[OR-Tools (Google Operations Research)](https://github.com/google/or-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/google/or-tools?style=social&color=white)](https://github.com/google/or-tools/stargazers)  
   Industry-leading open-source combinatorial optimization suite for solving complex Weapon-Target Assignment (WTA), vehicle routing, asset allocation, and multi-constraint scheduling problems.
 
-- **[PX4 Autopilot](https://github.com/PX4/PX4-Autopilot)** [![GitHub stars](https://img.shields.io/github/stars/PX4/PX4-Autopilot?style=social&color=white)](https://github.com/PX4/PX4-Autopilot/stargazers)  
+- **[PX4 Autopilot](https://github.com/PX4/PX4-Autopilot)** [![GitHub_Stars](https://img.shields.io/github/stars/PX4/PX4-Autopilot?style=social&color=white)](https://github.com/PX4/PX4-Autopilot/stargazers)  
   Open-source flight control software for drones and unmanned vehicles with MAVLink/ROS2 integration for autonomous mission execution and swarm coordination.
 
-- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent (OPA)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF declarative policy-as-code engine used to enforce Rules of Engagement (ROE) constraints, no-strike zone geofences, and human-in-the-loop authorization guardrails.
 
-- **[ByteTrack](https://github.com/FoundationVision/ByteTrack)** [![GitHub stars](https://img.shields.io/github/stars/FoundationVision/ByteTrack?style=social&color=white)](https://github.com/FoundationVision/ByteTrack/stargazers)  
+- **[ByteTrack](https://github.com/FoundationVision/ByteTrack)** [![GitHub_Stars](https://img.shields.io/github/stars/FoundationVision/ByteTrack?style=social&color=white)](https://github.com/FoundationVision/ByteTrack/stargazers)  
   High-performance open-source multi-object tracking (MOT) algorithm associating both high- and low-confidence detections to maintain continuous track IDs across video frames.
 
-- **[GNU Radio](https://github.com/gnuradio/gnuradio)** [![GitHub stars](https://img.shields.io/github/stars/gnuradio/gnuradio?style=social&color=white)](https://github.com/gnuradio/gnuradio/stargazers)  
+- **[GNU Radio](https://github.com/gnuradio/gnuradio)** [![GitHub_Stars](https://img.shields.io/github/stars/gnuradio/gnuradio?style=social&color=white)](https://github.com/gnuradio/gnuradio/stargazers)  
   Industry-standard open-source software-defined radio (SDR) framework for RF spectrum monitoring, direction finding, signal classification, and electronic support measures (ESM).
 
-- **[Drools (Apache KIE)](https://github.com/apache/incubator-kie-drools)** [![GitHub stars](https://img.shields.io/github/stars/apache/incubator-kie-drools?style=social&color=white)](https://github.com/apache/incubator-kie-drools/stargazers)  
+- **[Drools (Apache KIE)](https://github.com/apache/incubator-kie-drools)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/incubator-kie-drools?style=social&color=white)](https://github.com/apache/incubator-kie-drools/stargazers)  
   Enterprise open-source Business Rules Management System (BRMS) and DMN decision engine for codifying deterministic doctrinal rules and multi-criteria decision trees.
 
-- **[GDAL (Geospatial Data Abstraction Library)](https://github.com/OSGeo/gdal)** [![GitHub stars](https://img.shields.io/github/stars/OSGeo/gdal?style=social&color=white)](https://github.com/OSGeo/gdal/stargazers)  
+- **[GDAL (Geospatial Data Abstraction Library)](https://github.com/OSGeo/gdal)** [![GitHub_Stars](https://img.shields.io/github/stars/OSGeo/gdal?style=social&color=white)](https://github.com/OSGeo/gdal/stargazers)  
   Essential open-source translator library for raster and vector geospatial data formats, powering satellite imagery ingestion, orthorectification, and terrain elevation pipelines.
 
-- **[SAHI (Slicing Aided Hyper Inference)](https://github.com/obss/sahi)** [![GitHub stars](https://img.shields.io/github/stars/obss/sahi?style=social&color=white)](https://github.com/obss/sahi/stargazers)  
+- **[SAHI (Slicing Aided Hyper Inference)](https://github.com/obss/sahi)** [![GitHub_Stars](https://img.shields.io/github/stars/obss/sahi?style=social&color=white)](https://github.com/obss/sahi/stargazers)  
   Lightweight open-source vision library for performing sliced inference and fine-tuning to detect small, distant objects in high-resolution satellite and drone imagery.
 
-- **[GeoPandas](https://github.com/geopandas/geopandas)** [![GitHub stars](https://img.shields.io/github/stars/geopandas/geopandas?style=social&color=white)](https://github.com/geopandas/geopandas/stargazers)  
+- **[GeoPandas](https://github.com/geopandas/geopandas)** [![GitHub_Stars](https://img.shields.io/github/stars/geopandas/geopandas?style=social&color=white)](https://github.com/geopandas/geopandas/stargazers)  
   Open-source Python library extending pandas to enable spatial operations, geofence intersections, and tactical geospatial data analysis.
 
-- **[TorchGeo (Microsoft)](https://github.com/microsoft/torchgeo)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white)](https://github.com/microsoft/torchgeo/stargazers)  
+- **[TorchGeo (Microsoft)](https://github.com/microsoft/torchgeo)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/torchgeo?style=social&color=white)](https://github.com/microsoft/torchgeo/stargazers)  
   Open-source PyTorch domain library providing geospatial datasets, samplers, and pre-trained models for automated object detection and classification in satellite and aerial imagery.
 
-- **[FilterPy](https://github.com/rlabbe/filterpy)** [![GitHub stars](https://img.shields.io/github/stars/rlabbe/filterpy?style=social&color=white)](https://github.com/rlabbe/filterpy/stargazers)  
+- **[FilterPy](https://github.com/rlabbe/filterpy)** [![GitHub_Stars](https://img.shields.io/github/stars/rlabbe/filterpy?style=social&color=white)](https://github.com/rlabbe/filterpy/stargazers)  
   Open-source Python library implementing Extended Kalman Filters (EKF), Unscented Kalman Filters (UKF), and particle filters for noisy radar, EO/IR, and telemetry target tracking.
 
-- **[Pyomo](https://github.com/Pyomo/pyomo)** [![GitHub stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers)  
+- **[Pyomo](https://github.com/Pyomo/pyomo)** [![GitHub_Stars](https://img.shields.io/github/stars/Pyomo/pyomo?style=social&color=white)](https://github.com/Pyomo/pyomo/stargazers)  
   Open-source Python optimization modeling language supporting linear, mixed-integer, and nonlinear programming for operations research, logistics, and optimal asset assignment.
 
-- **[JSBSim](https://github.com/JSBSim-Team/jsbsim)** [![GitHub stars](https://img.shields.io/github/stars/JSBSim-Team/jsbsim?style=social&color=white)](https://github.com/JSBSim-Team/jsbsim/stargazers)  
+- **[JSBSim](https://github.com/JSBSim-Team/jsbsim)** [![GitHub_Stars](https://img.shields.io/github/stars/JSBSim-Team/jsbsim?style=social&color=white)](https://github.com/JSBSim-Team/jsbsim/stargazers)  
   Open-source 6-DoF flight dynamics and trajectory simulation engine used to model aerodynamic performance and range envelopes.
 
-- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
+- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub_Stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
   Spatial database extender for PostgreSQL supporting 3D distance queries, polygon no-strike zone intersections, and real-time track indexing.
 
-- **[MMRotate (OpenMMLab)](https://github.com/open-mmlab/mmrotate)** [![GitHub stars](https://img.shields.io/github/stars/open-mmlab/mmrotate?style=social&color=white)](https://github.com/open-mmlab/mmrotate/stargazers)  
+- **[MMRotate (OpenMMLab)](https://github.com/open-mmlab/mmrotate)** [![GitHub_Stars](https://img.shields.io/github/stars/open-mmlab/mmrotate?style=social&color=white)](https://github.com/open-mmlab/mmrotate/stargazers)  
   Open-source oriented object detection toolbox built on PyTorch tailored specifically for arbitrary-oriented targets in aerial and satellite remote sensing imagery.
 
-- **[Timefold Solver (formerly OptaPlanner)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
+- **[Timefold Solver (formerly OptaPlanner)](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers)  
   Open-source constraint satisfaction and planning engine in Java/Python for optimizing multi-asset task pairing, sortie scheduling, and resource allocation under strict operational rules.
 
-- **[GRASS GIS](https://github.com/OSGeo/grass)** [![GitHub stars](https://img.shields.io/github/stars/OSGeo/grass?style=social&color=white)](https://github.com/OSGeo/grass/stargazers)  
+- **[GRASS GIS](https://github.com/OSGeo/grass)** [![GitHub_Stars](https://img.shields.io/github/stars/OSGeo/grass?style=social&color=white)](https://github.com/OSGeo/grass/stargazers)  
   Powerful open-source geospatial analysis engine offering high-precision 3D viewshed modeling (`r.viewshed`), line-of-sight profiling, and terrain cost-surface computation.
 
-- **[FreeTAKServer (ATAK Ecosystem)](https://github.com/FreeTAKTeam/FreeTakServer)** [![GitHub stars](https://img.shields.io/github/stars/FreeTAKTeam/FreeTakServer?style=social&color=white)](https://github.com/FreeTAKTeam/FreeTakServer/stargazers)  
+- **[FreeTAKServer (ATAK Ecosystem)](https://github.com/FreeTAKTeam/FreeTakServer)** [![GitHub_Stars](https://img.shields.io/github/stars/FreeTAKTeam/FreeTakServer?style=social&color=white)](https://github.com/FreeTAKTeam/FreeTakServer/stargazers)  
   Open-source tactical situational awareness server supporting Cursor-on-Target (CoT) track sharing, geofencing, and blue-force deconfliction.
 
-- **[milsymbol](https://github.com/spatialillusions/milsymbol)** [![GitHub stars](https://img.shields.io/github/stars/spatialillusions/milsymbol?style=social&color=white)](https://github.com/spatialillusions/milsymbol/stargazers)  
+- **[milsymbol](https://github.com/spatialillusions/milsymbol)** [![GitHub_Stars](https://img.shields.io/github/stars/spatialillusions/milsymbol?style=social&color=white)](https://github.com/spatialillusions/milsymbol/stargazers)  
   Pure JavaScript open-source library for rendering standardized NATO APP-6 and US MIL-STD-2525 military unit, sensor, and track symbology on decision-support maps.
 
-- **[Stone Soup (Dstl)](https://github.com/dstl/Stone-Soup)** [![GitHub stars](https://img.shields.io/github/stars/dstl/Stone-Soup?style=social&color=white)](https://github.com/dstl/Stone-Soup/stargazers)  
+- **[Stone Soup (Dstl)](https://github.com/dstl/Stone-Soup)** [![GitHub_Stars](https://img.shields.io/github/stars/dstl/Stone-Soup?style=social&color=white)](https://github.com/dstl/Stone-Soup/stargazers)  
   Open-source Python framework developed by the UK Defence Science and Technology Laboratory (Dstl) for multi-target tracking, Kalman filtering, sensor fusion, and state estimation.
 
-- **[Orekit](https://github.com/CS-SI/Orekit)** [![GitHub stars](https://img.shields.io/github/stars/CS-SI/Orekit?style=social&color=white)](https://github.com/CS-SI/Orekit/stargazers)  
+- **[Orekit](https://github.com/CS-SI/Orekit)** [![GitHub_Stars](https://img.shields.io/github/stars/CS-SI/Orekit?style=social&color=white)](https://github.com/CS-SI/Orekit/stargazers)  
   Low-level open-source space dynamics library in Java for satellite orbit propagation, pass prediction, and space situational awareness (SSA).
 
 ---
